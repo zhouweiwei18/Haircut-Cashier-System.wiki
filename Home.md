@@ -4,7 +4,9 @@
 ## _我的解决方案_
 我将我的想法先大致阐释一下，下面有具体的每个功能模块。顾客不一定都通过线下的方式，也可以通过线上的方式实时的掌握理发店里面的动态信息，还是以一位顾客要去理发的这个需求出发开始，可以提前下单预约理发时间：
 1. 首先可以去该理发店网站看下当下店里面的忙碌状态，并选择自己想要的服务(比如说理发，洗头，烫头等)
- 
+<img src="https://github.com/zhouweiwei18/Haircut-Cashier-System/blob/master/%E6%AF%95%E8%AE%BE%E5%9B%BE%E7%89%87%E7%B4%A0%E6%9D%90/%E9%97%A8%E5%BA%97%E5%AE%98%E7%BD%91.png" height="100px" width="250px" >
+<img src="https://github.com/zhouweiwei18/Haircut-Cashier-System/blob/master/%E6%AF%95%E8%AE%BE%E5%9B%BE%E7%89%87%E7%B4%A0%E6%9D%90/%E9%80%89%E6%8B%A9%E5%BF%83%E6%80%A1%E7%90%86%E5%8F%91%E5%B8%88.png" height="100px" width="250px" >
+
 ***
 ## 先说下后台管理模块 
 
